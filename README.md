@@ -54,8 +54,6 @@ message NotificationRequest {
 
 🐳 Docker Setup
 # Clone the repo
-git clone https://github.com/<your-username>/trading-signal-notifier.git
-cd trading-signal-notifier
 
 # Run with Docker Compose
 docker-compose up --build
